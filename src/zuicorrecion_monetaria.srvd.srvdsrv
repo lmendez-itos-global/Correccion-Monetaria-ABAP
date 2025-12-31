@@ -1,0 +1,4 @@
+@EndUserText.label: 'SD correción monetaria'
+define service ZUICORRECION_MONETARIA {
+  expose zcorrecion_monetaria;
+}
